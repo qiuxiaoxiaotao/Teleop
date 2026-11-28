@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv*/
+venv/
+venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.cache/
+
+# Local builds, ROS workspaces, and runtime state
+build/
+install/
+devel/
+log/
+logs/
+.runtime/
+.github-upload/
+*.o
+*.a
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+__MACOSX/
+
+# Local credentials and TLS certificates (regenerate on each machine)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Raw recordings
+*.bag
+*.db3
+*.mcap
